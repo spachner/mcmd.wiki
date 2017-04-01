@@ -16,20 +16,18 @@ Although the Shoes's application is able to start *mcmd* it is better to start *
 
 Start the previously installed Shows and press the "Maintain Shoes" button
 
-[[https://github.com/spachner/mcmd/blob/master/docs/shoes.png]
+[[https://github.com/spachner/mcmd/blob/master/docs/shoes.png]]
 
 cshoes is a script which allows to start Ruby/Shoes scripts from a command line and has to be generated once from the 
 
-[[https://github.com/spachner/mcmd/blob/master/docs/cshoes.png]
+[[https://github.com/spachner/mcmd/blob/master/docs/cshoes.png]]
 
 Press the "cshoes" button to generate the script. Remember the location. Probably you want to add the location to your PATH.
 
 ### Start mcmd
 
-`
-cd /path/to/mcmd
-/path/to/cshoes mcmd.rb
-`
+`cd /path/to/mcmd`
+`/path/to/cshoes mcmd.rb`
 
 ## Screenshots
 [[https://github.com/spachner/mcmd/blob/master/docs/mcmd_small.png]]
