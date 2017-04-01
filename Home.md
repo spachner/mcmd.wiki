@@ -27,11 +27,19 @@ Press the "cshoes" button to generate the script. Remember the location. Probabl
 ### Start mcmd
 
 `cd /path/to/mcmd`
+
 `/path/to/cshoes mcmd.rb`
 
 ## Screenshots
+
 [[https://github.com/spachner/mcmd/blob/master/docs/mcmd_small.png]]
 
 [[https://github.com/spachner/mcmd/blob/master/docs/mcmd_large.png]]
 
-###
+[[https://github.com/spachner/mcmd/blob/master/docs/mcmd_shelloutput.png]]
+
+### Bugs
+
+Log window is experimental and will hang sometimes on large outputs. Seems to be a bug in shoes. Having unchecked the "Use Log" option let *mcmd* work quite reliable.
+
+Modifying commands live in *mcmd* by enabling option "Modify" are transient and not (yet) stored back. Please change to source mcmd.rb to modify the commands permanently.
