@@ -8,7 +8,9 @@ Welcome to the mcmd wiki!
 
 http://shoesrb.com
 
-**mcmd** is written in Ruby utilizing Shoes, which is a GUI extension for Ruby scripts. It is sufficient to install Shoes, the Ruby interpreter is incorporated into Shoes, no need to install Ruby manually.
+**mcmd** is written in Ruby utilizing **Shoes**, which is a GUI extension for Ruby scripts. It is sufficient to install Shoes, the Ruby interpreter is incorporated into Shoes, no need to install Ruby manually.
+
+Although **Shoes** is available to MacOS, Linux and Windows **mcmd** is currently only tested on MacOS.
 
 ## Create cshoes
 
