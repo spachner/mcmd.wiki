@@ -62,6 +62,7 @@ commands:
 
 # Bugs
 
-Log window is experimental and will hang sometimes on large outputs. Seems to be a bug in shoes. Having unchecked the "Use Log" option let **mcmd** work quite reliable.
+Log window is experimental and will hang sometimes on large outputs. Seems to be a bug in shoes. 
+Having option "Use Log" unchecked let **mcmd** work quite reliable.
 
-Modifications to commands live in **mcmd** by enabling option "Modify" are transient and not (yet) stored back. Please change to source **mcmd.rb** to modify the commands permanently.
+Modifications to commands live in **mcmd** by enabling option "Modify" are transient and not (yet) stored back. Please modify your config file supplied to _mcmd_ on start-up.
