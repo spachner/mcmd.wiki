@@ -35,6 +35,9 @@ The GUI buttons and commands are generated dynamically without any need to write
 
 <pre>
 ---
+version: 1
+baseDir: "/Users/spachner/Documents/dev/spr/mcmd"
+commands:
 - - ls -1
   - ls -1
 - - ls -l
