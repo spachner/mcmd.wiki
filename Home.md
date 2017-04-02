@@ -27,6 +27,28 @@ Press button **"cshoes"** to generate the script. Remember the location. Probabl
 
 `/absolute/path/to/cshoes /absolute/path/to/mcmd.rb [/absolute/path/to/<my-conf-file>.yaml]`
 
+# Example config file
+
+This is the easy to understand configuration file according to next screen shot. This file is automaticall generated on first start of _mcmd_ and should be modified to your needs. 
+
+The GUI buttons and commands are generated dynamically without any need to write Ruby code.
+
+<pre>
+---
+- - ls -1
+  - ls -1
+- - ls -l
+  - ls -l
+- - stdout err test
+  - "./testcmd.bash"
+- - pwd
+  - pwd
+- - cat large
+  - cat /var/log/monthly.out
+- - edit mcmd.rb
+  - atom /Users/spachner/Documents/dev/spr/mcmd/mcmd.rb
+</pre>
+
 # Screenshots
 
 [[https://github.com/spachner/mcmd/blob/master/docs/mcmd_small.png]]
