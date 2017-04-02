@@ -12,6 +12,11 @@ http://shoesrb.com
 
 Although **Shoes** is available to MacOS, Linux and Windows **mcmd** is currently only tested on MacOS.
 
+Versions tested:
+
+* Shoes:  3.3.2
+* MacOS: 10.12.13
+
 ## Create cshoes
 
 Although **Shoes's** application is able to start **mcmd** it is better to start **mcmd** from a shell prompt which allows you to watch the executed commands output more reliable (see bugs below).
