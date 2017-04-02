@@ -25,9 +25,7 @@ Press button **"cshoes"** to generate the script. Remember the location. Probabl
 
 # Start mcmd
 
-`cd /path/to/mcmd`
-
-`/path/to/cshoes mcmd.rb`
+`/absolute/path/to/cshoes /absolute/path/to/mcmd.rb [/absolute/path/to/<my-conf-file>.yaml]`
 
 # Screenshots
 
