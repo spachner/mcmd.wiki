@@ -10,16 +10,22 @@ http://shoesrb.com
 
 **mcmd** is written in Ruby utilizing **Shoes**, which is a GUI extension for Ruby scripts. It is sufficient to install Shoes, the Ruby interpreter is incorporated into Shoes, no need to install Ruby manually.
 
-Although **Shoes** is available to MacOS, Linux and Windows **mcmd** is currently only tested on MacOS.
+Although **Shoes** is available to MacOS, Linux and Windows **mcmd** is currently only tested on MacOS and Linux.
 
 Versions tested:
 
 * Shoes:  3.3.2
 * MacOS: 10.12.13
 
-## Create cshoes
+### Linux
+
+`chmod +x shoes-3.3.2-gtk3-x86_64.install && ./shoes-3.3.2-gtk3-x86_64.install`
+
+### MacOS Create cshoes
 
 Although **Shoes's** application is able to start **mcmd** it is better to start **mcmd** from a shell prompt which allows you to watch the executed commands output more reliable (see bugs below).
+
+MacOS
 
 Start the previously installed Shoes application and press the **"Maintain Shoes"** button. 
 Press button **"cshoes"** to generate the script. Remember the location. Probably you want to add the location to your PATH. 
@@ -30,7 +36,13 @@ Press button **"cshoes"** to generate the script. Remember the location. Probabl
 
 # Start mcmd
 
+MacOS
+
 `/absolute/path/to/cshoes /absolute/path/to/mcmd.rb [/absolute/path/to/<my-conf-file>.yaml]`
+
+Linux
+
+`~/.shoes/walkabout/shoes /absolute/path/to/mcmd.rb [/absolute/path/to/<my-conf-file>.yaml]`
 
 # Example config file
 
