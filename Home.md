@@ -49,6 +49,9 @@ Linux
 This is the easy to understand configuration file according to next screen shot. This file is automaticall generated on first start of _mcmd_ and should be modified to your needs. 
 
 The GUI buttons and commands are generated dynamically without any need to write Ruby code.
+
+## Variable substitution
+
 Variable substitution take place by simply replacing any command string "$(aButtonText)" by any matching button text. In the example below "$(lscmd) $(lsarg)" will be substituted to finally "ls -la". Variable substitution cab be done even recursively.
 
 <pre>
