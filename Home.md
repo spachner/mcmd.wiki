@@ -52,6 +52,7 @@ The GUI buttons and commands are generated dynamically without any need to write
 
 <pre>
 ---
+---
 version: 1
 baseDir: "/Users/spachner/Documents/dev/spr/mcmd"
 commands:
@@ -59,6 +60,8 @@ commands:
   - ls -1
 - - ls -l
   - ls -l
+- - ls var arg
+  - "$(lscmd) $(lsarg)"
 - - stdout err test
   - "./testcmd.bash"
 - - pwd
@@ -67,6 +70,10 @@ commands:
   - cat /var/log/monthly.out
 - - edit mcmd.rb
   - atom /Users/spachner/Documents/dev/spr/mcmd/mcmd.rb
+- - lscmd
+  - ls
+- - lsarg
+  - "-la"
 </pre>
 
 # Screenshots
